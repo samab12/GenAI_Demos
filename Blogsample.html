@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How GreenBlend Wins on LinkedIn: Blending Health, Sustainability & Smart Ads</title>
+  <meta name="description" content="See how GreenBlend combines nutrient-rich smoothies with a smart, objective-based LinkedIn advertising strategy—plus enjoy 20% off your first order." />
+  <meta name="keywords" content="GreenBlend, smoothies, eco-friendly, LinkedIn advertising, sustainability, healthy living, campaign strategy" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="How GreenBlend Wins on LinkedIn" />
+  <meta property="og:description" content="Blending health, sustainability & smart LinkedIn ads—inside our 7‑step workflow with results and tips." />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1542444459-db63c8ab2e8d?q=80&w=1200&auto=format&fit=crop" />
+  <meta property="og:url" content="https://example.com/greenblend-linkedin-blog" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How GreenBlend Wins on LinkedIn" />
+  <meta name="twitter:description" content="Our 7‑step workflow for sustainable growth on LinkedIn, plus a special offer." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1542444459-db63c8ab2e8d?q=80&w=1200&auto=format&fit=crop" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0f172a; /* slate-900 */
+      --panel:#0b1229; /* deeper panel */
+      --card:#111827ee; /* translucent */
+      --accent:#22c55e; /* green-500 */
+      --accent-2:#16a34a; /* green-600 */
+      --text:#e5e7eb; /* gray-200 */
+      --muted:#9ca3af; /* gray-400 */
+      --ring: 0 10px 30px rgba(34,197,94,.25);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:radial-gradient(1200px 600px at 20% -10%, #1e293b, transparent), radial-gradient(900px 500px at 120% 10%, #065f46, transparent), var(--bg); color:var(--text); font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";}
+    a{color:var(--accent)}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{
+      position:relative; overflow:hidden; border-radius:28px; background:linear-gradient(135deg, rgba(34,197,94,.12), rgba(56,189,248,.08)); padding:32px; display:grid; grid-template-columns:1.2fr 1fr; gap:24px; align-items:center; box-shadow:0 10px 60px rgba(0,0,0,.35);
+    }
+    @media (max-width:900px){header{grid-template-columns:1fr;}}
+    .badge{display:inline-flex; align-items:center; gap:10px; background:rgba(34,197,94,.12); color:#bbf7d0; border:1px solid rgba(34,197,94,.3); padding:8px 12px; border-radius:999px; font-weight:600; letter-spacing:.2px}
+    .title{font-family:"Playfair Display", serif; font-size:clamp(28px,4vw,48px); line-height:1.1; margin:12px 0 10px}
+    .subtitle{color:var(--muted); font-size:clamp(14px,2vw,18px)}
+    .hero-cta{display:flex; gap:12px; flex-wrap:wrap; margin-top:18px}
+    .btn{background:var(--accent); color:#071b0e; border:none; padding:12px 18px; border-radius:14px; font-weight:800; letter-spacing:.3px; cursor:pointer; box-shadow:var(--ring); transition:.2s transform ease, .2s box-shadow ease}
+    .btn:hover{transform:translateY(-1px)}
+    .btn.secondary{background:transparent; color:var(--text); border:1px solid rgba(229,231,235,.2)}
+
+    .hero-img{position:relative; height:100%; min-height:260px; border-radius:20px; background:linear-gradient(160deg, rgba(34,197,94,.25), rgba(0,0,0,.2)), url('https://images.unsplash.com/photo-1542444459-db63c8ab2e8d?q=80&w=1400&auto=format&fit=crop') center/cover no-repeat; box-shadow:0 30px 80px rgba(0,0,0,.35);}
+
+    main{margin-top:36px; display:grid; grid-template-columns: 2fr 1fr; gap:28px}
+    @media (max-width:1100px){main{grid-template-columns:1fr}}
+
+    article{background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.02)); border:1px solid rgba(255,255,255,.06); border-radius:22px; padding:28px; box-shadow:0 12px 40px rgba(0,0,0,.25)}
+    article h2{font-family:"Playfair Display", serif; margin:26px 0 10px; font-size:clamp(22px,2.8vw,32px)}
+    article p{line-height:1.7; color:#d1d5db}
+    .kpis{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:18px 0}
+    .kpi{background:rgba(17,24,39,.6); border:1px solid rgba(255,255,255,.06); border-radius:18px; padding:18px; text-align:center}
+    .kpi h3{margin:0; font-size:28px}
+    .kpi span{color:var(--muted); font-size:12px; letter-spacing:.2px}
+
+    .steps{display:grid; grid-template-columns:1fr; gap:12px}
+    .step{display:grid; grid-template-columns:auto 1fr; gap:14px; align-items:start; background:#0b1229; border:1px solid rgba(255,255,255,.06); border-radius:16px; padding:16px}
+    .step .num{height:38px; width:38px; border-radius:10px; background:linear-gradient(135deg, var(--accent), var(--accent-2)); color:#03220f; display:flex; align-items:center; justify-content:center; font-weight:900}
+    .callout{border-left:4px solid var(--accent); padding:12px 16px; background:rgba(34,197,94,.08); border-radius:10px; color:#d9f99d}
+
+    aside{position:sticky; top:16px; height:fit-content; display:grid; gap:16px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)); border:1px solid rgba(255,255,255,.08); border-radius:20px; padding:20px; box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    .coupon{display:flex; align-items:center; justify-content:space-between; gap:12px; border:2px dashed rgba(34,197,94,.5); border-radius:16px; padding:14px 16px; background:rgba(34,197,94,.08)}
+    .coupon code{font-weight:900; font-size:18px}
+    .mini{color:var(--muted); font-size:12px}
+
+    footer{opacity:.9; text-align:center; padding:34px 0; color:#a1a1aa}
+
+    .share{display:flex; gap:10px; flex-wrap:wrap}
+    .share a{display:inline-flex; align-items:center; gap:8px; padding:10px 12px; border:1px solid rgba(255,255,255,.12); border-radius:12px; text-decoration:none}
+
+    /* Accessibility helpers */
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  </style>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How GreenBlend Wins on LinkedIn: Blending Health, Sustainability & Smart Ads",
+    "description": "GreenBlend pairs eco-friendly smoothies with a 7-step, objective-based LinkedIn advertising workflow.",
+    "author": {"@type":"Organization","name":"GreenBlend"},
+    "publisher": {"@type":"Organization","name":"GreenBlend","logo":{"@type":"ImageObject","url":"https://dummyimage.com/120x120/22c55e/ffffff.png&text=GB"}},
+    "image": ["https://images.unsplash.com/photo-1542444459-db63c8ab2e8d?q=80&w=1200&auto=format&fit=crop"],
+    "mainEntityOfPage": "https://example.com/greenblend-linkedin-blog"
+  }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header aria-label="Hero">
+      <div>
+        <span class="badge" aria-label="Category">Marketing Playbook • Sustainability</span>
+        <h1 class="title">How GreenBlend is Blending Health, Sustainability & Smart Marketing on LinkedIn</h1>
+        <p class="subtitle">In a scroll-happy world, we pair <strong>nutrient‑rich, eco‑friendly smoothies</strong> with a <strong>7‑step LinkedIn ad workflow</strong> to reach the right people—at the right time—with the right message.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#offer">Get 20% Off – GREEN20</a>
+          <a class="btn secondary" href="#steps">See the 7 Steps</a>
+        </div>
+      </div>
+      <div class="hero-img" role="img" aria-label="Colorful smoothie bottles on a green background"></div>
+    </header>
+
+    <main>
+      <article aria-label="Blog article">
+        <p>Consumers today are both <em>health‑conscious</em> and <em>eco‑conscious</em>. <strong>GreenBlend</strong> isn’t just a smoothie—it’s a daily habit that makes you feel good and do good. Here’s how we turned that mission into momentum using LinkedIn’s objective‑based advertising flow.</p>
+
+        <div class="kpis" aria-label="Key results">
+          <div class="kpi"><h3>+28%</h3><span>Brand awareness</span></div>
+          <div class="kpi"><h3>+42%</h3><span>Website visits</span></div>
+          <div class="kpi"><h3>+15%</h3><span>Subscriptions</span></div>
+        </div>
+
+        <h2 id="steps">Step 1 — Set the Objective 🎯</h2>
+        <p>We defined success upfront: <strong>awareness</strong> with health‑minded professionals, <strong>website visits</strong> to explore flavors and sustainability, and <strong>lead generation</strong> for our subscription plan.</p>
+
+        <h2>Step 2 — Pinpoint the Audience 🧭</h2>
+        <p>LinkedIn’s professional graph let us target urban professionals, sustainability and wellness communities, and leaders exploring <strong>corporate wellness</strong> perks.</p>
+
+        <h2>Step 3 — Pick High‑Impact Formats 📲</h2>
+        <div class="callout">
+          <strong>Mix of formats:</strong> Sponsored Content (vibrant product shots), Message Ads (first‑order incentives), and Dynamic Ads (personalized prompts) to match user intent across the funnel.
+        </div>
+
+        <h2>Step 4 — Budget to Outcomes 💰</h2>
+        <p>We balanced <strong>CPC</strong> for traffic with <strong>CPM</strong> for reach. Budgets flexed weekly based on cost‑per‑result and creative engagement.</p>
+
+        <h2>Step 5 — Creative That Stops the Scroll 🎨</h2>
+        <p>Bold photography, concise headlines—like <em>“Fuel Your Hustle — Sustainably”</em>—and clear CTAs. We A/B tested flavors, captions, and offers to find the winning blend.</p>
+
+        <h2>Step 6 — Measure & Optimize 📊</h2>
+        <p>We tracked impressions, CTR, and conversion lift in Campaign Manager. Underperformers were iterated or paused; top ads got more juice.</p>
+
+        <h2>Step 7 — Scale What Works 🚀</h2>
+        <p>Winning audiences and creatives were rolled into lookalike segments and new geos—while retaining frequency caps for a positive user experience.</p>
+
+        <h2>Why It Works</h2>
+        <ul>
+          <li><strong>Objective‑first planning</strong> ties creative and bidding to real outcomes.</li>
+          <li><strong>Granular B2B targeting</strong> reaches wellness‑aligned professionals.</li>
+          <li><strong>Test‑and‑learn cadence</strong> compounds ROI week over week.</li>
+        </ul>
+
+        <h2>Try the GreenBlend Difference</h2>
+        <p>From <em>Pineapple‑Mint</em> refreshment to <em>Berry‑Basil Blast</em> zest, every bottle is crafted with <strong>organic ingredients</strong> in <strong>recyclable packaging</strong>. Great for busy mornings, post‑workout recovery, or mindful snacking.</p>
+
+        <div id="offer" class="callout" role="complementary" aria-label="Special offer">
+          <p><strong>Special Offer:</strong> Use code <strong>GREEN20</strong> for <strong>20% off</strong> your first order. Because the planet—and your schedule—deserve better.</p>
+        </div>
+
+        <h2>Share This Guide</h2>
+        <div class="share" aria-label="Share buttons">
+          <a href="#" aria-label="Share on LinkedIn" title="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4V23.5h-4V8zM8 8h3.8v2.1h.05c.53-1 1.82-2.1 3.75-2.1 4 0 4.7 2.6 4.7 6V23.5h-4V15.5c0-1.9 0-4.3-2.6-4.3-2.6 0-3 2-3 4.2V23.5H8V8z"/></svg>
+            LinkedIn
+          </a>
+          <a href="#" aria-label="Share on Twitter" title="Twitter/X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h4l-9 10 10 10h-4L10 12 18 2zM0 2h4l5.5 6.5L7 12 0 2zm0 20l7-10 2.5 3L4 22H0z"/></svg>
+            Share
+          </a>
+          <a href="#" aria-label="Copy link" title="Copy link" onclick="navigator.clipboard.writeText(location.href); alert('Link copied!'); return false;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.9 12a5 5 0 015-5h3v2h-3a3 3 0 100 6h3v2h-3a5 5 0 01-5-5zm7-3h3a5 5 0 010 10h-3v-2h3a3 3 0 100-6h-3V9z"/></svg>
+            Copy
+          </a>
+        </div>
+      </article>
+
+      <aside aria-label="Sidebar">
+        <div class="card">
+          <h3 style="margin-top:0">Subscribe for Tips & Perks</h3>
+          <p class="mini">Get campaigns, recipes, and exclusive discounts in your inbox.</p>
+          <form onsubmit="event.preventDefault(); alert('Thanks for subscribing!');" aria-label="Subscribe form">
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" type="email" placeholder="you@work.com" required style="width:100%; padding:12px 14px; border-radius:12px; border:1px solid rgba(255,255,255,.15); background:#0b1229; color:var(--text); margin-bottom:10px" />
+            <button class="btn" type="submit" style="width:100%">Join the List</button>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top:0">Why GreenBlend?</h3>
+          <ul style="margin:0; padding-left:18px; line-height:1.8">
+            <li>Organic ingredients, lower sugar.</li>
+            <li>Recyclable, eco‑friendly packaging.</li>
+            <li>Perfect for work, workouts, and on‑the‑go.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top:0">New to GreenBlend?</h3>
+          <div class="coupon" aria-label="Discount coupon">
+            <div>
+              <div class="mini">Use code</div>
+              <code>GREEN20</code>
+            </div>
+            <a class="btn" href="#offer" aria-label="Redeem 20% off">Redeem</a>
+          </div>
+          <p class="mini" style="margin-top:10px">Limited time. First order only.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      © <span id="year"></span> GreenBlend • Made with 💚 for people & planet
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
